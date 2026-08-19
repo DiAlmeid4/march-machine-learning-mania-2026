@@ -4,57 +4,41 @@
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
 
-Forecast the 2026 NCAA Basketball Tournaments
+Forecast the outcomes of the 2026 NCAA Division I Men's and Women's basketball
+tournaments for the [Kaggle March Machine Learning Mania 2026](https://www.kaggle.com/competitions/march-machine-learning-mania-2026)
+competition. Submissions are scored with the Brier score between predicted
+win probabilities and actual game outcomes.
 
 ## Project Organization
 
 ```
-├── LICENSE            <- Open-source license if one is chosen
-├── Makefile           <- Makefile with convenience commands like `make data` or `make train`
-├── README.md          <- The top-level README for developers using this project.
+├── Makefile              <- Convenience commands, e.g. `make data` or `make train`
+├── README.md             <- The top-level README for developers using this project.
+├── TODO.md                <- Problem framing and evaluation notes.
+├── data_instructions.md  <- Data dictionary for the Kaggle competition files.
 ├── data
-│   ├── external       <- Data from third party sources.
-│   ├── interim        <- Intermediate data that has been transformed.
-│   ├── processed      <- The final, canonical data sets for modeling.
-│   └── raw            <- The original, immutable data dump.
+│   ├── external          <- Data from third party sources.
+│   ├── interim            <- Intermediate data that has been transformed.
+│   ├── processed          <- The final, canonical data sets for modeling.
+│   └── raw                <- The original, immutable data dump (from Kaggle).
 │
-├── docs               <- A default mkdocs project; see www.mkdocs.org for details
+├── docs                  <- Scripts for loading competition data into PostgreSQL.
+│   ├── dataset.py
+│   ├── get_data.py
+│   └── send_data.py
 │
-├── models             <- Trained and serialized models, model predictions, or model summaries
+├── models                <- Trained and serialized models, model predictions, or model summaries.
 │
-├── notebooks          <- Jupyter notebooks. Naming convention is a number (for ordering),
-│                         the creator's initials, and a short `-` delimited description, e.g.
-│                         `1.0-jqp-initial-data-exploration`.
+├── notebooks             <- Jupyter notebooks, e.g. `data_explore.ipynb`.
 │
-├── pyproject.toml     <- Project configuration file with package metadata for 
-│                         march-machine-learning-mania-2026 and configuration for tools like black
+├── pyproject.toml        <- Project configuration file with package metadata.
 │
-├── references         <- Data dictionaries, manuals, and all other explanatory materials.
+├── references            <- Data dictionaries, manuals, and all other explanatory materials.
 │
-├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
-│   └── figures        <- Generated graphics and figures to be used in reporting
+├── reports               <- Generated analysis as HTML, PDF, LaTeX, etc.
+│   └── figures            <- Generated graphics and figures to be used in reporting.
 │
-├── requirements.txt   <- The requirements file for reproducing the analysis environment, e.g.
-│                         generated with `pip freeze > requirements.txt`
-│
-├── setup.cfg          <- Configuration file for flake8
-│
-└── march-machine-learning-mania-2026   <- Source code for use in this project.
-    │
-    ├── __init__.py             <- Makes march-machine-learning-mania-2026 a Python module
-    │
-    ├── config.py               <- Store useful variables and configuration
-    │
-    ├── dataset.py              <- Scripts to download or generate data
-    │
-    ├── features.py             <- Code to create features for modeling
-    │
-    ├── modeling                
-    │   ├── __init__.py 
-    │   ├── predict.py          <- Code to run model inference with trained models          
-    │   └── train.py            <- Code to train models
-    │
-    └── plots.py                <- Code to create visualizations
+└── requirements.txt      <- The requirements file for reproducing the analysis environment.
 ```
 
 --------
